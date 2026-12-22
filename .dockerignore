@@ -1,0 +1,10 @@
+.env
+data
+__pycache__
+*.pyc
+.venv
+venv
+.git
+.vscode
+.idea
+*.zip
